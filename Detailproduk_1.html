@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KRAFTA - Detail Baju Rajutan</title>
+    <!-- Menghubungkan ke file CSS -->
+    <link rel="stylesheet" href="Detailproduk_1.css">
+    <!-- Ikon Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- BAGIAN ATAS (HEADER) -->
+    <header>
+        <div class="top-bar">
+            <div class="container flex-between">
+                <p>Welcome to Clicon online eCommerce store.</p>
+                <div class="sosmed">
+                    <span>Follow us: </span>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-pinterest"></i></a>
+                    <a href="#"><i class="fab fa-reddit"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+        </div>
+
+        <div class="main-header">
+            <div class="container flex-between">
+                <a href="Homepage.html" class="logo" style="text-decoration: none; color: white;"><div class="logo-lingkaran"></div><span>KRAFTA</span></a>
+
+                <div class="kotak-cari">
+                    <input type="text" placeholder="Search for anything...">
+                    <button type="button"><i class="fas fa-search"></i></button>
+                </div>
+
+                <div class="ikon-header">
+                    <a href="Keranjang.html" class="keranjang">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span class="angka-keranjang" id="badge-keranjang">2</span>
+                    </a>
+                    <a href="Kelolaprofile.html"><i class="far fa-user"></i></a>
+                </div>
+            </div>
+        </div>
+
+        <div class="bottom-nav">
+            <div class="container flex-between">
+                <div class="menu-kiri">
+                    <select class="pilih-kategori" onchange="if(this.value) window.location.href=this.value">
+                        <option value="Homepage.html">All Category</option>
+                        <option value="Homepage.html">Tas</option>
+                        <option value="Homepage.html">Boneka</option>
+                        <option value="Homepage.html">Pakaian</option>
+                    </select>
+                    <a href="Homepage.html"><i class="fas fa-home"></i> Home</a>
+                    <a href="Track.html"><i class="fas fa-map-marker-alt"></i> Track Order</a>
+                    <a href="Customorder.html"><i class="fas fa-headphones"></i> Customer Support</a>
+                    <a href="Customorder.html"><i class="fas fa-info-circle"></i> Need Help</a>
+                </div>
+                <div class="nomor-telepon">
+                    <i class="fas fa-phone-alt"></i> +1-202-555-0104
+                </div>
+            </div>
+        </div>
+
+        <!-- Breadcrumb -->
+        <div class="breadcrumb">
+            <div class="container">
+                <a href="Homepage.html" style="color: inherit; text-decoration: none;"><i class="fas fa-home"></i> Home</a> &gt; Shop &gt; Shop Grid &gt; Pakaian &gt; <span class="aktif-biru">Baju Rajutan</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- BAGIAN UTAMA DETAIL PRODUK -->
+    <main class="container bagian-detail">
+        <div class="kolom-galeri">
+            <!-- Gambar Utama -->
+            <div class="gambar-utama-bungkus">
+                <img id="gambar-utama" src="Baju-Rajut-Wanita-002.jpg" alt="Baju Rajutan">
+            </div>
+            <!-- Pilihan Gambar Kecil (Thumbnail) -->
+            <div class="pilihan-thumbnail">
+                <img src="Baju-Rajut-Wanita-002.jpg" class="thumb aktif" onclick="gantiGambar(this)">
+                <img src="Baju-Rajut-Wanita-002.jpg" class="thumb" onclick="gantiGambar(this)">
+            </div>
+        </div>
+
+        <div class="kolom-info-produk">
+            <div class="penilaian">
+                <span class="bintang">★★★★★</span>
+                <span class="teks-ulasan">4.7 Star Rating</span>
+                <span class="teks-abu-kecil">(21,671 User feedback)</span>
+            </div>
+
+            <h1 class="nama-produk-besar">Baju Rajutan</h1>
+
+            <div class="info-sku">
+                <div><span>Sku:</span> A264671</div>
+                <div class="garis-pemisah-vertikal">|</div>
+                <div><span>Brand:</span> Rajutan</div>
+                <div class="garis-pemisah-vertikal">|</div>
+                <div><span>Availability:</span> <strong class="teks-hijau">In Stock</strong></div>
+                <div class="garis-pemisah-vertikal">|</div>
+                <div><span>Category:</span> Pakaian</div>
+            </div>
+
+            <div class="harga-box">
+                <span class="harga-diskon">Rp 130.000</span>
+                <span class="harga-normal">Rp 199.000</span>
+            </div>
+
+            <hr class="garis-tipis">
+
+            <!-- Pilihan Warna & Ukuran -->
+            <div class="pilihan-atribut">
+                <div class="grup-atribut">
+                    <label>Color</label>
+                    <div class="pilihan-warna">
+                        <span class="lingkaran-warna biru"></span>
+                        <span class="lingkaran-warna kuning aktif"></span>
+                        <span class="lingkaran-warna krem"></span>
+                    </div>
+                </div>
+
+                <div class="grup-atribut">
+                    <label>Size</label>
+                    <select class="pilih-ukuran">
+                        <option>L</option>
+                        <option>M</option>
+                        <option>XL</option>
+                        <option>XXL</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- Tombol Jumlah & Aksi Beli -->
+            <div class="aksi-beli-bungkus">
+                <div class="pengatur-jumlah">
+                    <button onclick="kurangJumlah()">-</button>
+                    <input type="text" id="angka-jumlah" value="01" readonly>
+                    <button onclick="tambahJumlah()">+</button>
+                </div>
+
+                <button class="tombol-tambah-keranjang" onclick="tambahKeKeranjang()">
+                    ADD TO CART <i class="fas fa-shopping-cart"></i>
+                </button>
+
+                <button class="tombol-beli-sekarang" onclick="window.location.href='Keranjang.html'">
+                    BUY NOW
+                </button>
+            </div>
+
+            <div class="info-bagikan">
+                <span>Share product:</span>
+                <a href="#"><i class="fab fa-copy"></i></a>
+                <a href="#"><i class="fab fa-pinterest"></i></a>
+                <a href="#"><i class="fab fa-facebook"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+            </div>
+
+            <div class="jaminan-aman">
+                <small>100% Guarantee Safe Checkout</small>
+                <div class="ikon-pembayaran">
+                    <i class="fab fa-cc-visa"></i>
+                    <i class="fab fa-cc-mastercard"></i>
+                    <i class="fab fa-cc-paypal"></i>
+                    <i class="fab fa-cc-apple-pay"></i>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- BAGIAN DESKRIPSI & INFORMASI TAMBAHAN -->
+    <section class="container bagian-deskripsi-tab">
+        <div class="tab-menu-deskripsi">
+            <button class="tab-d-btn aktif">DESCRIPTION</button>
+            <button class="tab-d-btn">ADDITIONAL INFORMATION</button>
+            <button class="tab-d-btn">SPECIFICATION</button>
+            <button class="tab-d-btn">REVIEW</button>
+        </div>
+
+        <div class="isi-tab-deskripsi">
+            <div class="kolom-deskripsi-teks">
+                <h3>Description</h3>
+                <p>Baju Sweater rajut berlengan panjang warna krem nude ini hadir dengan detail motif kepang (cable knit) yang trendi, memberikan kesan cozy dan aesthetic untuk penampilan harianmu. Terbuat dari bahan benang rajut tebal yang tetap lembut, adem, dan tidak gatal di kulit. Sweater ini sangat nyaman dipakai untuk kuliah, kerja, atau sekadar hangout santai di cuaca dingin.</p>
+            </div>
+
+            <div class="kolom-fitur">
+                <h3>Feature</h3>
+                <ul>
+                    <li><i class="fas fa-check-circle"></i> Free 1 Year Warranty</li>
+                    <li><i class="fas fa-check-circle"></i> Free Shipping & Fasted Delivery</li>
+                    <li><i class="fas fa-check-circle"></i> 100% Money-back guarantee</li>
+                    <li><i class="fas fa-check-circle"></i> 24/7 Customer support</li>
+                    <li><i class="fas fa-check-circle"></i> Secure payment method</li>
+                </ul>
+            </div>
+
+            <div class="kolom-pengiriman">
+                <h3>Shipping Information</h3>
+                <p><strong>Courier:</strong> 2 - 4 days, free shipping</p>
+                <p><strong>Local Shipping:</strong> up to one week, $19.00</p>
+                <p><strong>UPS Ground Shipping:</strong> 4 - 6 days, $29.00</p>
+                <p><strong>Unishop Global Export:</strong> 3 - 4 days, $39.00</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- BAGIAN BAWAH (FOOTER) -->
+    <footer>
+        <div class="container isi-footer">
+            <div class="kolom-footer">
+                <div class="logo footer-logo">
+                    <div class="logo-lingkaran oranye"></div>
+                    <span>KRAFTA</span>
+                </div>
+                <p class="teks-abu">Customer Supports:</p>
+                <p class="telepon-footer">(629) 555-0129</p>
+                <p class="alamat">4517 Washington Ave.<br>Manchester, Kentucky 39495</p>
+                <p class="email-footer">info@kinbo.com</p>
+            </div>
+
+            <div class="kolom-footer">
+                <h4>TOP CATEGORY</h4>
+                <ul>
+                    <li><a href="Homepage.html">Tas</a></li>
+                    <li><a href="Homepage.html">Boneka</a></li>
+                    <li><a href="Homepage.html">Pakaian</a></li>
+                    <li><a href="Homepage.html">Topi & Peci</a></li>
+                    <li><a href="Homepage.html">Alat Rajut</a></li>
+                    <li><a href="Homepage.html" class="link-kuning">Browse All Product &rarr;</a></li>
+                </ul>
+            </div>
+
+            <div class="kolom-footer">
+                <h4>QUICK LINKS</h4>
+                <ul>
+                    <li><a href="Homepage.html">Shop Product</a></li>
+                    <li><a href="Keranjang.html">Shoping Cart</a></li>
+                    <li><a href="Customorder.html">Custom Order</a></li>
+                    <li><a href="Track.html">Track Order</a></li>
+                    <li><a href="Customorder.html">Customer Help</a></li>
+                    <li><a href="Kelolaprofile.html">User Account</a></li>
+                </ul>
+            </div>
+
+            <div class="kolom-footer">
+                <h4>DOWNLOAD APP</h4>
+                <a href="#" class="tombol-aplikasi">
+                    <i class="fab fa-google-play"></i>
+                    <div>
+                        <small>Get it now</small>
+                        <strong>Google Play</strong>
+                    </div>
+                </a>
+                <a href="#" class="tombol-aplikasi">
+                    <i class="fab fa-apple"></i>
+                    <div>
+                        <small>Get it now</small>
+                        <strong>App Store</strong>
+                    </div>
+                </a>
+            </div>
+
+            <div class="kolom-footer">
+                <h4>POPULAR TAG</h4>
+                <div class="kumpulan-tag">
+                    <span>Tas</span>
+                    <span>Pakaian</span>
+                    <span>Jaket</span>
+                    <span>Sweeter</span>
+                    <span>Boneka</span>
+                    <span>Topi</span>
+                    <span class="tag-aktif">Peci</span>
+                    <span>Dompet</span>
+                    <span>Jarum Rajut</span>
+                    <span>Benang</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="copyright">
+            Kinbo - eCommerce Template © 2021. Design by Templatecookie
+        </div>
+    </footer>
+
+    <!-- Menghubungkan ke file JavaScript -->
+    <script src="Detailproduk_1.js"></script>
+</body>
+</html>

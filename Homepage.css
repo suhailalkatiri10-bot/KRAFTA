@@ -1,0 +1,482 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-color: #ffffff;
+    color: #191C1F;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.flex-between {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* --- HEADER --- */
+.top-bar {
+    background-color: #1B6392;
+    color: white;
+    font-size: 13px;
+    padding: 10px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.sosmed a {
+    color: white;
+    margin-left: 10px;
+    text-decoration: none;
+}
+
+.main-header {
+    background-color: #1B6392;
+    padding: 18px 0;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.logo-lingkaran {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    border: 7px solid white;
+}
+
+.logo-lingkaran.oranye {
+    border-color: #FA8232;
+}
+
+.kotak-cari {
+    display: flex;
+    background: white;
+    border-radius: 4px;
+    width: 500px;
+    padding: 4px;
+}
+
+.kotak-cari input {
+    border: none;
+    outline: none;
+    padding: 8px 12px;
+    width: 100%;
+    font-size: 14px;
+}
+
+.kotak-cari button {
+    background: none;
+    border: none;
+    padding: 0 15px;
+    cursor: pointer;
+    color: #191C1F;
+    font-size: 16px;
+}
+
+.ikon-header {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.ikon-header a {
+    color: white;
+    font-size: 22px;
+    position: relative;
+    text-decoration: none;
+}
+
+.angka-keranjang {
+    position: absolute;
+    top: -6px;
+    right: -8px;
+    background: white;
+    color: #1B6392;
+    font-size: 11px;
+    font-weight: bold;
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.bottom-nav {
+    background-color: white;
+    border-bottom: 1px solid #E4E7E9;
+    padding: 12px 0;
+    font-size: 14px;
+}
+
+.menu-kiri {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+.pilih-kategori {
+    background-color: #F2F4F5;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 4px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.menu-kiri a {
+    text-decoration: none;
+    color: #5F6C72;
+}
+
+/* Breadcrumb */
+.breadcrumb {
+    background-color: #F2F4F5;
+    padding: 16px 0;
+    font-size: 13px;
+    color: #5F6C72;
+}
+
+.aktif-biru {
+    color: #2DA5F3;
+}
+
+/* --- HALAMAN SHOP (SIDEBAR & PRODUK) --- */
+.halaman-shop {
+    display: flex;
+    gap: 30px;
+    padding-top: 40px;
+    padding-bottom: 60px;
+}
+
+/* Sidebar Kiri */
+.sidebar {
+    width: 260px;
+    flex-shrink: 0;
+}
+
+.blok-filter h4 {
+    font-size: 14px;
+    margin-bottom: 16px;
+    color: #191C1F;
+}
+
+.pilihan-radio {
+    display: block;
+    font-size: 14px;
+    color: #475156;
+    margin-bottom: 10px;
+    cursor: pointer;
+}
+
+.pilihan-radio input {
+    accent-color: #FA8232;
+    margin-right: 8px;
+}
+
+.garis-tipis {
+    border: none;
+    border-top: 1px solid #E4E7E9;
+    margin: 24px 0;
+}
+
+/* Slider Harga Hiasan */
+.slider-palsu {
+    position: relative;
+    height: 16px;
+    margin-bottom: 14px;
+    display: flex;
+    align-items: center;
+}
+
+.garis-oranye {
+    width: 100%;
+    height: 3px;
+    background-color: #FA8232;
+}
+
+.titik-kiri, .titik-kanan {
+    width: 14px;
+    height: 14px;
+    background: white;
+    border: 2px solid #FA8232;
+    border-radius: 50%;
+    position: absolute;
+}
+
+.titik-kiri { left: 25%; }
+.titik-kanan { right: 15%; }
+
+.input-harga {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 16px;
+}
+
+.input-harga input {
+    width: 50%;
+    padding: 8px 10px;
+    border: 1px solid #E4E7E9;
+    border-radius: 4px;
+    font-size: 13px;
+}
+
+/* Tag di Sidebar */
+.tag-sidebar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.tag-sidebar span {
+    border: 1px solid #E4E7E9;
+    padding: 6px 12px;
+    font-size: 13px;
+    border-radius: 3px;
+    color: #191C1F;
+    cursor: pointer;
+}
+
+.tag-sidebar span.tag-terpilih {
+    background-color: #FFF3EB;
+    border-color: #FA8232;
+    color: #FA8232;
+    font-weight: bold;
+}
+
+/* Konten Produk Kanan */
+.konten-produk {
+    flex: 1;
+}
+
+.baris-kontrol {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 16px;
+}
+
+.cari-produk {
+    display: flex;
+    align-items: center;
+    border: 1px solid #E4E7E9;
+    border-radius: 4px;
+    padding: 8px 14px;
+    width: 380px;
+}
+
+.cari-produk input {
+    border: none;
+    outline: none;
+    width: 100%;
+    font-size: 14px;
+}
+
+.urutkan {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 14px;
+    color: #475156;
+}
+
+.urutkan select {
+    padding: 8px 14px;
+    border: 1px solid #E4E7E9;
+    border-radius: 4px;
+    outline: none;
+}
+
+.baris-filter-aktif {
+    background-color: #F2F4F5;
+    padding: 12px 20px;
+    border-radius: 4px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 13px;
+    margin-bottom: 24px;
+}
+
+.teks-abu-kecil {
+    color: #5F6C72;
+    margin-right: 10px;
+}
+
+.badge-filter {
+    color: #191C1F;
+    font-weight: 500;
+}
+
+.badge-filter i {
+    margin-left: 6px;
+    color: #77878F;
+    cursor: pointer;
+}
+
+/* Grid 4 Kolom Produk */
+.grid-produk {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+}
+
+.kartu-produk {
+    border: 1px solid #E4E7E9;
+    border-radius: 4px;
+    padding: 14px;
+    transition: 0.2s;
+    background: white;
+}
+
+.kartu-produk:hover, .kartu-aktif {
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+    border-color: #FA8232;
+}
+
+.bungkus-gambar {
+    position: relative;
+    width: 100%;
+    height: 170px;
+    margin-bottom: 12px;
+    overflow: hidden;
+    border-radius: 3px;
+}
+
+.bungkus-gambar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Tombol aksi yang muncul di atas gambar */
+.tombol-hover {
+    display: none;
+}
+
+.tombol-hover button {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    border: none;
+    background: white;
+    color: #191C1F;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.tombol-hover button.btn-mata-oranye {
+    background: #FA8232;
+    color: white;
+}
+
+.bintang {
+    color: #FA8232;
+    font-size: 13px;
+    margin-bottom: 6px;
+}
+
+.bintang span {
+    color: #77878F;
+    font-size: 12px;
+}
+
+.nama-produk {
+    font-size: 14px;
+    font-weight: normal;
+    color: #191C1F;
+    margin-bottom: 6px;
+}
+
+.harga-produk {
+    font-size: 14px;
+    font-weight: bold;
+    color: #2DA5F3;
+}
+
+/* --- FOOTER --- */
+footer {
+    background-color: #191C1F;
+    color: white;
+    padding-top: 60px;
+}
+
+.isi-footer {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr 1.2fr 1.5fr;
+    gap: 30px;
+    padding-bottom: 50px;
+}
+
+.footer-logo { margin-bottom: 20px; }
+.teks-abu { color: #77878F; font-size: 13px; margin-bottom: 4px; }
+.telepon-footer { font-size: 18px; font-weight: bold; margin-bottom: 12px; }
+.alamat { color: #ADB7BC; font-size: 14px; line-height: 1.5; margin-bottom: 12px; }
+.email-footer { font-size: 14px; }
+
+.kolom-footer h4 { font-size: 15px; margin-bottom: 18px; }
+.kolom-footer ul { list-style: none; }
+.kolom-footer ul li { margin-bottom: 10px; }
+.kolom-footer ul li a { color: #929FA5; text-decoration: none; font-size: 14px; }
+.kolom-footer ul li a.link-kuning { color: #EBC80C; }
+
+.tombol-aplikasi {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background-color: #303639;
+    color: white;
+    text-decoration: none;
+    padding: 12px 16px;
+    border-radius: 4px;
+    margin-bottom: 12px;
+}
+
+.tombol-aplikasi i { font-size: 24px; }
+.tombol-aplikasi small { display: block; font-size: 11px; color: #ADB7BC; }
+
+.kumpulan-tag { display: flex; flex-wrap: wrap; gap: 8px; }
+.kumpulan-tag span {
+    border: 1px solid #303639;
+    padding: 6px 12px;
+    font-size: 13px;
+    border-radius: 3px;
+    color: white;
+}
+.kumpulan-tag span.tag-aktif { background-color: #303639; border-color: white; }
+
+.copyright {
+    text-align: center;
+    padding: 20px;
+    border-top: 1px solid #303639;
+    color: #ADB7BC;
+    font-size: 13px;
+}
+.kartu-produk {
+    width: 250px; /* Atur lebar kotak produk */
+    border: 1px solid #E4E7E9;
+    padding: 15px;
+    background: white;
+    border-radius: 4px;
+}
+
+.gambar-produk-bungkus img {
+    width: 100%;        /* Lebar mengikuti kotak */
+    height: 180px;      /* Tinggi diseragamkan */
+    object-fit: cover;  /* Supaya gambar tidak gepeng */
+}

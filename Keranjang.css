@@ -1,0 +1,433 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-color: #ffffff;
+    color: #191C1F;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.flex-between {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* --- HEADER --- */
+.top-bar {
+    background-color: #1B6392;
+    color: white;
+    font-size: 13px;
+    padding: 10px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.sosmed a {
+    color: white;
+    margin-left: 10px;
+    text-decoration: none;
+}
+
+.main-header {
+    background-color: #1B6392;
+    padding: 18px 0;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.logo-lingkaran {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    border: 7px solid white;
+}
+
+.logo-lingkaran.oranye {
+    border-color: #FA8232;
+}
+
+.kotak-cari {
+    display: flex;
+    background: white;
+    border-radius: 4px;
+    width: 500px;
+    padding: 4px;
+}
+
+.kotak-cari input {
+    border: none;
+    outline: none;
+    padding: 8px 12px;
+    width: 100%;
+    font-size: 14px;
+}
+
+.kotak-cari button {
+    background: none;
+    border: none;
+    padding: 0 15px;
+    cursor: pointer;
+    color: #191C1F;
+    font-size: 16px;
+}
+
+.ikon-header {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.ikon-header a {
+    color: white;
+    font-size: 22px;
+    position: relative;
+    text-decoration: none;
+}
+
+.angka-keranjang {
+    position: absolute;
+    top: -6px;
+    right: -8px;
+    background: white;
+    color: #1B6392;
+    font-size: 11px;
+    font-weight: bold;
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.bottom-nav {
+    background-color: white;
+    border-bottom: 1px solid #E4E7E9;
+    padding: 12px 0;
+    font-size: 14px;
+}
+
+.menu-kiri {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+.pilih-kategori {
+    background-color: #F2F4F5;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 4px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.menu-kiri a {
+    text-decoration: none;
+    color: #5F6C72;
+}
+
+/* Breadcrumb */
+.breadcrumb {
+    background-color: #F2F4F5;
+    padding: 16px 0;
+    font-size: 13px;
+    color: #5F6C72;
+}
+
+.aktif-biru {
+    color: #2DA5F3;
+}
+
+/* --- HALAMAN KERANJANG --- */
+.halaman-keranjang {
+    display: flex;
+    align-items: flex-start;
+    gap: 30px;
+    padding-top: 50px;
+    padding-bottom: 80px;
+}
+
+/* Kotak Kiri: Daftar Barang */
+.kotak-daftar-barang {
+    flex: 1;
+    border: 1px solid #E4E7E9;
+    border-radius: 4px;
+    background: white;
+}
+
+.judul-kotak {
+    padding: 20px 24px;
+}
+
+.judul-kotak h3 {
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.tabel-keranjang {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.tabel-keranjang thead {
+    background-color: #F2F4F5;
+    border-top: 1px solid #E4E7E9;
+    border-bottom: 1px solid #E4E7E9;
+}
+
+.tabel-keranjang th {
+    text-align: left;
+    padding: 12px 24px;
+    font-size: 12px;
+    color: #475156;
+    font-weight: 600;
+}
+
+.tabel-keranjang td {
+    padding: 20px 24px;
+    border-bottom: 1px solid #E4E7E9;
+    font-size: 14px;
+}
+
+.info-produk-tabel {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.tombol-hapus {
+    background: none;
+    border: none;
+    font-size: 18px;
+    color: #929FA5;
+    cursor: pointer;
+    transition: 0.2s ease; /* Animasi perpindahan halus */
+}
+
+/* Mengubah efek saat kursor diarahkan tanpa warna merah */
+.tombol-hapus:hover {
+    color: #191C1F; /* Berubah jadi warna agak gelap */
+    transform: scale(1.1); /* Efek animasi sedikit membesar */
+}
+
+.info-produk-tabel img {
+    width: 60px;
+    height: 60px;
+    object-fit: cover;
+    border-radius: 3px;
+    border: 1px solid #E4E7E9;
+}
+
+.teks-harga {
+    color: #475156;
+}
+
+.teks-subtotal {
+    font-weight: 600;
+    color: #191C1F;
+}
+
+/* Pengatur Jumlah (- 01 +) */
+.pengatur-jumlah {
+    display: inline-flex;
+    align-items: center;
+    border: 1px solid #E4E7E9;
+    border-radius: 4px;
+    padding: 4px 8px;
+}
+
+.pengatur-jumlah button {
+    background: none;
+    border: none;
+    width: 24px;
+    height: 28px;
+    font-size: 16px;
+    color: #191C1F;
+    cursor: pointer;
+}
+
+.pengatur-jumlah button:hover {
+    color: #FA8232;
+}
+
+.input-qty {
+    width: 36px;
+    border: none;
+    text-align: center;
+    font-size: 14px;
+    color: #475156;
+    outline: none;
+}
+
+/* Tombol Bawah Tabel */
+.aksi-bawah-tabel {
+    padding: 20px 24px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.tombol-biru-outline {
+    background: white;
+    border: 2px solid #2DA5F3;
+    color: #2DA5F3;
+    padding: 12px 20px;
+    border-radius: 4px;
+    font-size: 13px;
+    font-weight: bold;
+    text-decoration: none;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.tombol-biru-outline:hover {
+    background-color: #2DA5F3;
+    color: white;
+}
+
+/* Kotak Kanan: Card Totals */
+.kotak-total {
+    width: 360px;
+    border: 1px solid #E4E7E9;
+    border-radius: 4px;
+    padding: 24px;
+    background: white;
+}
+
+.kotak-total h3 {
+    font-size: 18px;
+    font-weight: 500;
+    margin-bottom: 20px;
+}
+
+.baris-rincian {
+    display: flex;
+    justify-content: space-between;
+    font-size: 14px;
+    margin-bottom: 14px;
+}
+
+.baris-rincian span {
+    color: #5F6C72;
+}
+
+.baris-rincian strong {
+    color: #191C1F;
+    font-weight: 500;
+}
+
+.garis-tipis {
+    border: none;
+    border-top: 1px solid #E4E7E9;
+    margin: 18px 0;
+}
+
+.baris-total-akhir {
+    display: flex;
+    justify-content: space-between;
+    font-size: 16px;
+    margin-bottom: 24px;
+}
+
+.baris-total-akhir strong {
+    font-size: 18px;
+    color: #191C1F;
+}
+
+.tombol-checkout {
+    width: 100%;
+    background-color: #FA8232;
+    color: white;
+    border: none;
+    padding: 15px;
+    border-radius: 4px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.tombol-checkout:hover {
+    background-color: #e67122;
+}
+
+/* --- FOOTER --- */
+footer {
+    background-color: #191C1F;
+    color: white;
+    padding-top: 60px;
+}
+
+.isi-footer {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr 1.2fr 1.5fr;
+    gap: 30px;
+    padding-bottom: 50px;
+}
+
+.footer-logo { margin-bottom: 20px; }
+.teks-abu { color: #77878F; font-size: 13px; margin-bottom: 4px; }
+.telepon-footer { font-size: 18px; font-weight: bold; margin-bottom: 12px; }
+.alamat { color: #ADB7BC; font-size: 14px; line-height: 1.5; margin-bottom: 12px; }
+.email-footer { font-size: 14px; }
+
+.kolom-footer h4 { font-size: 15px; margin-bottom: 18px; }
+.kolom-footer ul { list-style: none; }
+.kolom-footer ul li { margin-bottom: 10px; }
+.kolom-footer ul li a { color: #929FA5; text-decoration: none; font-size: 14px; }
+.kolom-footer ul li a.link-kuning { color: #EBC80C; }
+
+.tombol-aplikasi {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background-color: #303639;
+    color: white;
+    text-decoration: none;
+    padding: 12px 16px;
+    border-radius: 4px;
+    margin-bottom: 12px;
+}
+
+.tombol-aplikasi i { font-size: 24px; }
+.tombol-aplikasi small { display: block; font-size: 11px; color: #ADB7BC; }
+
+.kumpulan-tag { display: flex; flex-wrap: wrap; gap: 8px; }
+.kumpulan-tag span {
+    border: 1px solid #303639;
+    padding: 6px 12px;
+    font-size: 13px;
+    border-radius: 3px;
+    color: white;
+}
+.kumpulan-tag span.tag-aktif { background-color: #303639; border-color: white; }
+
+.copyright {
+    text-align: center;
+    padding: 20px;
+    border-top: 1px solid #303639;
+    color: #ADB7BC;
+    font-size: 13px;
+}

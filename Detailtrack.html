@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KRAFTA - Detail Lacak Pesanan</title>
+    <!-- Menghubungkan ke file CSS -->
+    <link rel="stylesheet" href="Detailtrack.css">
+    <!-- Ikon Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- BAGIAN ATAS (HEADER) -->
+    <header>
+        <div class="top-bar">
+            <div class="container flex-between">
+                <p>Welcome to Clicon online eCommerce store</p>
+                <div class="sosmed">
+                    <span>Follow us: </span>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-pinterest"></i></a>
+                    <a href="#"><i class="fab fa-reddit"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+        </div>
+
+        <div class="main-header">
+            <div class="container flex-between">
+                <a href="Homepage.html" class="logo" style="text-decoration: none; color: white;"><div class="logo-lingkaran"></div><span>KRAFTA</span></a>
+
+                <div class="kotak-cari">
+                    <input type="text" placeholder="Search for anything...">
+                    <button type="button"><i class="fas fa-search"></i></button>
+                </div>
+
+                <div class="ikon-header">
+                    <a href="Keranjang.html" class="keranjang">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span class="angka-keranjang" id="badge-keranjang">2</span>
+                    </a>
+                    <a href="Kelolaprofile.html"><i class="far fa-user"></i></a>
+                </div>
+            </div>
+        </div>
+
+        <div class="bottom-nav">
+            <div class="container flex-between">
+                <div class="menu-kiri">
+                    <select class="pilih-kategori" onchange="if(this.value) window.location.href=this.value">
+                        <option value="Homepage.html">All Category</option>
+                        <option value="Homepage.html">Tas</option>
+                        <option value="Homepage.html">Boneka</option>
+                        <option value="Homepage.html">Pakaian</option>
+                    </select>
+                    <a href="Homepage.html"><i class="fas fa-home"></i> Home</a>
+                    <a href="Track.html"><i class="fas fa-map-marker-alt"></i> Track Order</a>
+                    <a href="Customorder.html"><i class="fas fa-headphones"></i> Customer Support</a>
+                    <a href="Customorder.html"><i class="fas fa-info-circle"></i> Need Help</a>
+                </div>
+                <div class="nomor-telepon">
+                    <i class="fas fa-phone-alt"></i> +1-202-555-0104
+                </div>
+            </div>
+        </div>
+
+        <!-- Breadcrumb -->
+        <div class="breadcrumb">
+            <div class="container">
+                <a href="Homepage.html" style="color: inherit; text-decoration: none;"><i class="fas fa-home"></i> Home</a> &gt; Pages &gt; Track Order &gt; <span class="aktif-biru">Details</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- BAGIAN UTAMA DETAIL PESANAN -->
+    <main class="container bagian-detail-order">
+        
+        <!-- Kotak Informasi Utama Pesanan -->
+        <div class="kartu-info-pesanan">
+            <div class="header-kartu-pesanan">
+                <div>
+                    <h3 class="nomor-resi">#96459761</h3>
+                    <p class="info-kecil">2 Products &nbsp;&bull;&nbsp; Order Placed in 17 Sep, 2026 at 7:32 PM</p>
+                </div>
+                <div class="total-harga-resi">
+                    Rp.65.000
+                </div>
+            </div>
+
+            <!-- Bagian Status Progress Bar -->
+            <div class="bagian-progress">
+                <p class="teks-estimasi">Order expected arrival <strong>23 Jan, 2021</strong></p>
+                
+                <div class="garis-progress-container">
+                    <div class="garis-progress-isi"></div>
+                    
+                    <!-- Titik 1: Order Placed (Selesai/Centang) -->
+                    <div class="titik-langkah selesai">
+                        <div class="lingkaran-ikon"><i class="fas fa-check"></i></div>
+                        <div class="label-langkah">
+                            <i class="fas fa-clipboard-list"></i>
+                            <span>Order Placed</span>
+                        </div>
+                    </div>
+
+                    <!-- Titik 2: Packaging (Sedang Berjalan/Aktif) -->
+                    <div class="titik-langkah aktif">
+                        <div class="lingkaran-ikon"></div>
+                        <div class="label-langkah">
+                            <i class="fas fa-box"></i>
+                            <span>Packaging</span>
+                        </div>
+                    </div>
+
+                    <!-- Titik 3: On The Road -->
+                    <div class="titik-langkah">
+                        <div class="lingkaran-ikon"></div>
+                        <div class="label-langkah">
+                            <i class="fas fa-truck"></i>
+                            <span>On The Road</span>
+                        </div>
+                    </div>
+
+                    <!-- Titik 4: Delivered -->
+                    <div class="titik-langkah">
+                        <div class="lingkaran-ikon"></div>
+                        <div class="label-langkah">
+                            <i class="fas fa-handshake"></i>
+                            <span>Delivered</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Kotak Riwayat Aktivitas Pesanan (Order Activity) -->
+        <div class="kartu-aktivitas">
+            <h3>Order Activity</h3>
+
+            <div class="daftar-aktivitas">
+                <!-- Aktivitas 1 -->
+                <div class="item-aktivitas">
+                    <div class="ikon-aktivitas hijau">
+                        <i class="fas fa-check"></i>
+                    </div>
+                    <div class="teks-aktivitas">
+                        <p>Your order has been delivered. Thank you for shopping at Clicon!</p>
+                        <small>23 Jan, 2021 at 7:32 PM</small>
+                    </div>
+                </div>
+
+                <!-- Aktivitas 2 -->
+                <div class="item-aktivitas">
+                    <div class="ikon-aktivitas biru">
+                        <i class="far fa-user"></i>
+                    </div>
+                    <div class="teks-aktivitas">
+                        <p>Our delivery man (John Wick) Has picked-up your order for delivery.</p>
+                        <small>23 Jan, 2021 at 2:00 PM</small>
+                    </div>
+                </div>
+
+                <!-- Aktivitas 3 -->
+                <div class="item-aktivitas">
+                    <div class="ikon-aktivitas biru-muda">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <div class="teks-aktivitas">
+                        <p>Your order has reached at last mile hub.</p>
+                        <small>22 Jan, 2021 at 8:00 AM</small>
+                    </div>
+                </div>
+
+                <!-- Aktivitas 4 -->
+                <div class="item-aktivitas">
+                    <div class="ikon-aktivitas biru-muda">
+                        <i class="fas fa-shipping-fast"></i>
+                    </div>
+                    <div class="teks-aktivitas">
+                        <p>Your order on the way to (last mile) hub.</p>
+                        <small>21, 2021 at 5:32 AM</small>
+                    </div>
+                </div>
+
+                <!-- Aktivitas 5 -->
+                <div class="item-aktivitas">
+                    <div class="ikon-aktivitas hijau">
+                        <i class="fas fa-check"></i>
+                    </div>
+                    <div class="teks-aktivitas">
+                        <p>Your order is successfully verified.</p>
+                        <small>20 Jan, 2021 at 7:32 PM</small>
+                    </div>
+                </div>
+
+                <!-- Aktivitas 6 -->
+                <div class="item-aktivitas">
+                    <div class="ikon-aktivitas biru-muda">
+                        <i class="far fa-file-alt"></i>
+                    </div>
+                    <div class="teks-aktivitas">
+                        <p>Your order has been confirmed.</p>
+                        <small>19 Jan, 2021 at 2:61 PM</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- BAGIAN BAWAH (FOOTER) -->
+    <footer>
+        <div class="container isi-footer">
+            <div class="kolom-footer">
+                <div class="logo footer-logo">
+                    <div class="logo-lingkaran oranye"></div>
+                    <span>KRAFTA</span>
+                </div>
+                <p class="teks-abu">Customer Supports:</p>
+                <p class="telepon-footer">(629) 555-0129</p>
+                <p class="alamat">4517 Washington Ave.<br>Manchester, Kentucky 39495</p>
+                <p class="email-footer">info@kinbo.com</p>
+            </div>
+
+            <div class="kolom-footer">
+                <h4>TOP CATEGORY</h4>
+                <ul>
+                    <li><a href="Homepage.html">Tas</a></li>
+                    <li><a href="Homepage.html">Boneka</a></li>
+                    <li><a href="Homepage.html">Pakaian</a></li>
+                    <li><a href="Homepage.html">Topi & Peci</a></li>
+                    <li><a href="Homepage.html">Alat Rajut</a></li>
+                    <li><a href="Homepage.html" class="link-kuning">Browse All Product &rarr;</a></li>
+                </ul>
+            </div>
+
+            <div class="kolom-footer">
+                <h4>QUICK LINKS</h4>
+                <ul>
+                    <li><a href="Homepage.html">Shop Product</a></li>
+                    <li><a href="Keranjang.html">Shoping Cart</a></li>
+                    <li><a href="Customorder.html">Custom Order</a></li>
+                    <li><a href="Track.html">Track Order</a></li>
+                    <li><a href="Customorder.html">Customer Help</a></li>
+                    <li><a href="Kelolaprofile.html">User Account</a></li>
+                </ul>
+            </div>
+
+            <div class="kolom-footer">
+                <h4>DOWNLOAD APP</h4>
+                <a href="#" class="tombol-aplikasi">
+                    <i class="fab fa-google-play"></i>
+                    <div>
+                        <small>Get it now</small>
+                        <strong>Google Play</strong>
+                    </div>
+                </a>
+                <a href="#" class="tombol-aplikasi">
+                    <i class="fab fa-apple"></i>
+                    <div>
+                        <small>Get it now</small>
+                        <strong>App Store</strong>
+                    </div>
+                </a>
+            </div>
+
+            <div class="kolom-footer">
+                <h4>POPULAR TAG</h4>
+                <div class="kumpulan-tag">
+                    <span>Tas</span>
+                    <span>Pakaian</span>
+                    <span>Jaket</span>
+                    <span>Sweeter</span>
+                    <span>Boneka</span>
+                    <span>Topi</span>
+                    <span class="tag-aktif">Peci</span>
+                    <span>Dompet</span>
+                    <span>Jarum Rajut</span>
+                    <span>Benang</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="copyright">
+            Kinbo - eCommerce Template © 2021. Design by Templatecookie
+        </div>
+    </footer>
+
+    <!-- Menghubungkan ke file JavaScript -->
+    <script src="Detailtrack.js"></script>
+</body>
+</html>

@@ -1,0 +1,478 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-color: #ffffff;
+    color: #191C1F;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.flex-between {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* --- HEADER --- */
+.top-bar {
+    background-color: #1B6392;
+    color: white;
+    font-size: 13px;
+    padding: 10px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.sosmed a {
+    color: white;
+    margin-left: 10px;
+    text-decoration: none;
+}
+
+.main-header {
+    background-color: #1B6392;
+    padding: 18px 0;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.logo-lingkaran {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    border: 7px solid white;
+}
+
+.logo-lingkaran.oranye {
+    border-color: #FA8232;
+}
+
+.kotak-cari {
+    display: flex;
+    background: white;
+    border-radius: 4px;
+    width: 500px;
+    padding: 4px;
+}
+
+.kotak-cari input {
+    border: none;
+    outline: none;
+    padding: 8px 12px;
+    width: 100%;
+    font-size: 14px;
+}
+
+.kotak-cari button {
+    background: none;
+    border: none;
+    padding: 0 15px;
+    cursor: pointer;
+    color: #191C1F;
+    font-size: 16px;
+}
+
+.ikon-header {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.ikon-header a {
+    color: white;
+    font-size: 22px;
+    position: relative;
+    text-decoration: none;
+}
+
+.angka-keranjang {
+    position: absolute;
+    top: -6px;
+    right: -8px;
+    background: white;
+    color: #1B6392;
+    font-size: 11px;
+    font-weight: bold;
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.bottom-nav {
+    background-color: white;
+    border-bottom: 1px solid #E4E7E9;
+    padding: 12px 0;
+    font-size: 14px;
+}
+
+.menu-kiri {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+.pilih-kategori {
+    background-color: #F2F4F5;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 4px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.menu-kiri a {
+    text-decoration: none;
+    color: #5F6C72;
+}
+
+.menu-kiri a:hover {
+    color: #1B6392;
+}
+
+.nomor-telepon {
+    color: #191C1F;
+    font-weight: 500;
+}
+
+/* Breadcrumb */
+.breadcrumb {
+    background-color: #F2F4F5;
+    padding: 16px 0;
+    font-size: 13px;
+    color: #5F6C72;
+}
+
+.aktif-biru {
+    color: #2DA5F3;
+}
+
+/* --- HALAMAN PAYMENT --- */
+.halaman-payment {
+    display: flex;
+    align-items: flex-start;
+    gap: 30px;
+    padding-top: 50px;
+    padding-bottom: 80px;
+}
+
+.kolom-form-payment {
+    flex: 1;
+}
+
+.kartu-payment {
+    border: 1px solid #E4E7E9;
+    border-radius: 4px;
+    padding: 24px;
+    margin-bottom: 24px;
+    background: white;
+}
+
+.kartu-payment h3 {
+    font-size: 18px;
+    font-weight: 500;
+    margin-bottom: 20px;
+    color: #191C1F;
+}
+
+.baris-dua-kolom {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+}
+
+.grup-input {
+    margin-bottom: 16px;
+}
+
+.grup-input label {
+    display: block;
+    font-size: 13px;
+    color: #191C1F;
+    margin-bottom: 8px;
+}
+
+.grup-input input,
+.grup-input textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #E4E7E9;
+    border-radius: 4px;
+    font-size: 14px;
+    outline: none;
+}
+
+.grup-input input:focus,
+.grup-input textarea:focus {
+    border-color: #FA8232;
+}
+
+/* Pilihan Metode Pembayaran */
+.grid-metode-bayar {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+    margin-bottom: 18px;
+}
+
+.opsi-metode {
+    border: 1px solid #E4E7E9;
+    border-radius: 4px;
+    padding: 16px 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    cursor: pointer;
+    text-align: center;
+    transition: 0.2s;
+}
+
+.opsi-metode input[type="radio"] {
+    accent-color: #FA8232;
+}
+
+.ikon-metode {
+    font-size: 24px;
+    color: #FA8232;
+}
+
+.opsi-metode span {
+    font-size: 13px;
+    font-weight: 500;
+    color: #191C1F;
+}
+
+.opsi-metode.aktif {
+    border-color: #FA8232;
+    background-color: #FFF3EB;
+}
+
+.kotak-info-metode {
+    background-color: #F2F4F5;
+    padding: 16px;
+    border-radius: 4px;
+    font-size: 13px;
+    color: #475156;
+    line-height: 1.6;
+}
+
+.kotak-info-metode i {
+    color: #2DA5F3;
+    margin-right: 6px;
+}
+
+.input-kartu-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin-top: 10px;
+}
+
+.input-kartu-grid input {
+    padding: 10px;
+    border: 1px solid #E4E7E9;
+    border-radius: 4px;
+    background: white;
+    font-size: 13px;
+}
+
+/* Kotak Kanan: Order Summary */
+.kotak-summary {
+    width: 380px;
+    border: 1px solid #E4E7E9;
+    border-radius: 4px;
+    padding: 24px;
+    background: white;
+}
+
+.kotak-summary h3 {
+    font-size: 18px;
+    font-weight: 500;
+    margin-bottom: 20px;
+}
+
+.list-produk-summary {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    margin-bottom: 18px;
+}
+
+.item-summary {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.item-summary img {
+    width: 54px;
+    height: 54px;
+    object-fit: cover;
+    border-radius: 4px;
+    border: 1px solid #E4E7E9;
+}
+
+.detail-item-summary {
+    flex: 1;
+}
+
+.detail-item-summary p {
+    font-size: 14px;
+    color: #191C1F;
+    margin-bottom: 4px;
+}
+
+.detail-item-summary small {
+    font-size: 13px;
+    color: #5F6C72;
+}
+
+.detail-item-summary strong {
+    color: #2DA5F3;
+}
+
+.baris-rincian {
+    display: flex;
+    justify-content: space-between;
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+.baris-rincian span {
+    color: #5F6C72;
+}
+
+.baris-rincian strong {
+    color: #191C1F;
+    font-weight: 500;
+}
+
+.garis-tipis {
+    border: none;
+    border-top: 1px solid #E4E7E9;
+    margin: 16px 0;
+}
+
+.baris-total-akhir {
+    display: flex;
+    justify-content: space-between;
+    font-size: 16px;
+    margin-bottom: 22px;
+}
+
+.baris-total-akhir strong {
+    font-size: 18px;
+    color: #191C1F;
+}
+
+.tombol-bayar {
+    width: 100%;
+    background-color: #FA8232;
+    color: white;
+    border: none;
+    padding: 15px;
+    border-radius: 4px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.tombol-bayar:hover {
+    background-color: #e67122;
+}
+
+.link-kembali-cart {
+    display: block;
+    text-align: center;
+    margin-top: 14px;
+    font-size: 13px;
+    color: #2DA5F3;
+    text-decoration: none;
+}
+
+.link-kembali-cart:hover {
+    text-decoration: underline;
+}
+
+/* --- FOOTER --- */
+footer {
+    background-color: #191C1F;
+    color: white;
+    padding-top: 60px;
+}
+
+.isi-footer {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr 1.2fr 1.5fr;
+    gap: 30px;
+    padding-bottom: 50px;
+}
+
+.footer-logo { margin-bottom: 20px; }
+.teks-abu { color: #77878F; font-size: 13px; margin-bottom: 4px; }
+.telepon-footer { font-size: 18px; font-weight: bold; margin-bottom: 12px; }
+.alamat { color: #ADB7BC; font-size: 14px; line-height: 1.5; margin-bottom: 12px; }
+.email-footer { font-size: 14px; }
+
+.kolom-footer h4 { font-size: 15px; margin-bottom: 18px; }
+.kolom-footer ul { list-style: none; }
+.kolom-footer ul li { margin-bottom: 10px; }
+.kolom-footer ul li a { color: #929FA5; text-decoration: none; font-size: 14px; }
+.kolom-footer ul li a.link-kuning { color: #EBC80C; }
+
+.tombol-aplikasi {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background-color: #303639;
+    color: white;
+    text-decoration: none;
+    padding: 12px 16px;
+    border-radius: 4px;
+    margin-bottom: 12px;
+}
+
+.tombol-aplikasi i { font-size: 24px; }
+.tombol-aplikasi small { display: block; font-size: 11px; color: #ADB7BC; }
+
+.kumpulan-tag { display: flex; flex-wrap: wrap; gap: 8px; }
+.kumpulan-tag span {
+    border: 1px solid #303639;
+    padding: 6px 12px;
+    font-size: 13px;
+    border-radius: 3px;
+    color: white;
+}
+.kumpulan-tag span.tag-aktif { background-color: #303639; border-color: white; }
+
+.copyright {
+    text-align: center;
+    padding: 20px;
+    border-top: 1px solid #303639;
+    color: #ADB7BC;
+    font-size: 13px;
+}
